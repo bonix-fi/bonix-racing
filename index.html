@@ -59,6 +59,9 @@ h1 .logo{display:block;width:2.6em;height:auto;overflow:visible}
 .btn{display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.4rem;border-radius:999px;background:var(--ghost);color:var(--ink);font-weight:600;text-decoration:none;transition:background .2s}
 .btn:hover{background:var(--glow)}
 .btn svg{width:1.15em;height:1.15em}
+.btn-alt{background:transparent;color:var(--ghost);box-shadow:inset 0 0 0 2px var(--ghost);transition:background .2s,color .2s,box-shadow .2s}
+.btn-alt:hover{color:var(--ink);box-shadow:inset 0 0 0 2px var(--glow)}
+.links{display:flex;flex-wrap:wrap;gap:.75rem}
 
 /* Liveries */
 .wrap{max-width:1200px;margin:0 auto;padding:0 clamp(1.25rem,4vw,3rem)}
@@ -109,10 +112,16 @@ dialog button:focus-visible{outline:2px solid var(--glow)}
     <p class="num" aria-hidden="true">21</p>
     <h1><span class="vh">Bonix </span><svg class="logo" viewBox="15480 9980 2780 1140" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="25" stroke-linejoin="round"><path d="M 16341,10389 C 16292,10389 16244,10437 16244,10486 L 16244,10746 C 16244,10794 16292,10843 16341,10843 L 16479,10843 C 16527,10843 16576,10794 16576,10746 L 16576,10486 C 16576,10437 16527,10389 16479,10389 L 16341,10389 Z"/><path d="M 16316,10284 L 16503,10284 C 16586,10284 16668,10366 16668,10448 L 16668,10783 C 16668,10865 16586,10947 16503,10947 L 16316,10947 C 16234,10947 16152,10865 16152,10783 L 16152,10448 C 16152,10366 16234,10284 16316,10284 Z"/><path d="M 17402,10947 L 17347,10947 17347,10283 17457,10283 17457,10947 17402,10947 Z"/><path d="M 18200,10095 L 17898,10591 18111,10855 18238,10855 18238,10947 18185,10947 18185,10947 18065,10947 17846,10676 17588,11100 17497,11050 17777,10590 17550,10297 17556,10284 17649,10284 17829,10506 18109,10044 18200,10095 Z"/><path d="M 17133,10284 L 17244,10284 17244,10855 C 17244,10872 17240,10886 17231,10901 17223,10915 17212,10926 17198,10934 17183,10943 17169,10947 17152,10947 17135,10947 17120,10943 17106,10934 17091,10926 17080,10915 17072,10901 17066,10890 17062,10880 17061,10869 L 16875,10413 16875,10947 16765,10947 16765,10376 C 16765,10376 16775,10342 16783,10327 16792,10312 16802,10302 16817,10293 16832,10285 16846,10281 16863,10281 16880,10281 16895,10285 16909,10293 16924,10302 16934,10312 16943,10327 16945,10331 16947,10336 16949,10340 L 16950,10340 17133,10792 17133,10284 Z"/><path d="M 15650,10642 L 15650,10854 15873,10854 C 15911,10854 15949,10817 15949,10779 L 15949,10672 C 15949,10634 15911,10596 15873,10596 L 15650,10596 15650,10512 15539,10512 15539,10376 15650,10376 15650,10486 15872,10486 C 15910,10486 15949,10448 15949,10410 L 15949,10299 C 15949,10261 15910,10223 15872,10223 L 15650,10223 15650,10247 15539,10247 15539,10146 15539,10141 C 15551,10136 15564,10134 15577,10134 L 15919,10134 C 15989,10134 16060,10205 16060,10275 L 16060,10435 C 16060,10474 16038,10513 16007,10540 16038,10567 16060,10606 16060,10646 L 16060,10806 C 16060,10876 15989,10947 15919,10947 L 15631,10947 15539,10947 15539,10642 15650,10642 Z"/></g><g fill="currentColor" stroke="currentColor" stroke-width="28" stroke-linejoin="round"><path d="M 16303,10345 C 16254,10345 16206,10393 16206,10442 L 16206,10702 C 16206,10750 16254,10799 16303,10799 L 16441,10799 C 16489,10799 16538,10750 16538,10702 L 16538,10442 C 16538,10393 16489,10345 16441,10345 L 16303,10345 Z M 16278,10240 L 16465,10240 C 16548,10240 16630,10322 16630,10404 L 16630,10739 C 16630,10821 16548,10903 16465,10903 L 16278,10903 C 16196,10903 16114,10821 16114,10739 L 16114,10404 C 16114,10322 16196,10240 16278,10240 Z"/><path d="M 17366,10903 L 17310,10903 17310,10239 17421,10239 17421,10903 17366,10903 Z"/><path d="M 18162,10051 L 17860,10547 18073,10811 18200,10811 18200,10903 18147,10903 18147,10903 18027,10903 17808,10632 17550,11056 17459,11006 17739,10546 17512,10253 17518,10240 17611,10240 17791,10462 18071,10000 18162,10051 Z"/><path d="M 17095,10240 L 17206,10240 17206,10811 C 17206,10828 17202,10842 17193,10857 17185,10871 17174,10882 17160,10890 17145,10899 17131,10903 17114,10903 17097,10903 17082,10899 17068,10890 17053,10882 17042,10871 17034,10857 17028,10846 17024,10836 17023,10825 L 16837,10369 16837,10903 16727,10903 16727,10332 C 16727,10332 16737,10298 16745,10283 16754,10268 16764,10258 16779,10249 16794,10241 16808,10237 16825,10237 16842,10237 16857,10241 16871,10249 16886,10258 16896,10268 16905,10283 16907,10287 16909,10292 16911,10296 L 16912,10296 17095,10748 17095,10240 Z"/><path d="M 15612,10598 L 15612,10810 15835,10810 C 15873,10810 15911,10773 15911,10735 L 15911,10628 C 15911,10590 15873,10552 15835,10552 L 15612,10552 15612,10468 15501,10468 15501,10332 15612,10332 15612,10442 15834,10442 C 15872,10442 15911,10404 15911,10366 L 15911,10255 C 15911,10217 15872,10179 15834,10179 L 15612,10179 15612,10203 15501,10203 15501,10102 15501,10097 C 15513,10092 15526,10090 15539,10090 L 15881,10090 C 15951,10090 16022,10161 16022,10231 L 16022,10391 C 16022,10430 16000,10469 15969,10496 16000,10523 16022,10562 16022,10602 L 16022,10762 C 16022,10832 15951,10903 15881,10903 L 15593,10903 15501,10903 15501,10598 15612,10598 Z"/></g></svg><span class="race">Racing</span></h1>
     <p class="lede">Gran Turismo 7 team running car #21.</p>
-    <a class="btn" href="https://www.instagram.com/bonix_sim.racing/">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
-      Follow on Instagram
-    </a>
+    <div class="links">
+      <a class="btn" href="https://www.instagram.com/bonix_sim.racing/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        Follow on Instagram
+      </a>
+      <a class="btn btn-alt" href="https://www.tiktok.com/@bonix_sim.racing">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2v13a4 4 0 1 1-4-4"/><path d="M14 2c.5 3 2.6 5 6 5.5"/></svg>
+        Follow on TikTok
+      </a>
+    </div>
   </div>
 </header>
 
@@ -160,10 +169,16 @@ dialog button:focus-visible{outline:2px solid var(--glow)}
       <h2>New liveries land on Instagram first</h2>
       <p>Race clips, photo mode shots and work in progress.</p>
     </div>
-    <a class="btn" href="https://www.instagram.com/bonix_sim.racing/">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
-      @bonix_sim.racing
-    </a>
+    <div class="links">
+      <a class="btn" href="https://www.instagram.com/bonix_sim.racing/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        Instagram
+      </a>
+      <a class="btn btn-alt" href="https://www.tiktok.com/@bonix_sim.racing">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2v13a4 4 0 1 1-4-4"/><path d="M14 2c.5 3 2.6 5 6 5.5"/></svg>
+        TikTok
+      </a>
+    </div>
   </div>
 </section>
 
