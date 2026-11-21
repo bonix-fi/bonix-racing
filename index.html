@@ -100,6 +100,10 @@ dialog img{width:100%;aspect-ratio:16/9;border-radius:6px;background:var(--deep)
 dialog form{position:absolute;top:.5rem;right:.5rem}
 dialog button{all:unset;cursor:pointer;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:rgba(7,11,31,.7);color:var(--ghost);font-size:1.5rem}
 dialog button:focus-visible{outline:2px solid var(--glow)}
+dialog .nav{position:absolute;top:50%;translate:0 -50%}
+dialog .prev{left:.5rem}
+dialog .next{right:.5rem}
+dialog .nav svg{width:24px;height:24px}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -195,13 +199,26 @@ dialog button:focus-visible{outline:2px solid var(--glow)}
 <dialog id="lb" aria-label="Livery image">
   <form method="dialog"><button aria-label="Close">×</button></form>
   <img alt="">
+  <button class="nav prev" aria-label="Previous image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="nav next" aria-label="Next image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
 </dialog>
 
 <script>
 const lb = document.getElementById('lb'), big = lb.querySelector('img');
+let shots = [], cur = 0;
+const show = n => {
+  cur = (n + shots.length) % shots.length;
+  big.src = shots[cur].dataset.full; big.alt = shots[cur].querySelector('img').alt;
+};
 document.querySelectorAll('.shots button').forEach(b => b.addEventListener('click', () => {
-  big.src = b.dataset.full; big.alt = b.querySelector('img').alt; lb.showModal();
+  shots = [...b.parentElement.children]; show(shots.indexOf(b)); lb.showModal();
 }));
+lb.querySelector('.prev').addEventListener('click', () => show(cur - 1));
+lb.querySelector('.next').addEventListener('click', () => show(cur + 1));
+lb.addEventListener('keydown', e => {
+  if (e.key === 'ArrowLeft') show(cur - 1);
+  else if (e.key === 'ArrowRight') show(cur + 1);
+});
 lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
 lb.addEventListener('close', () => big.removeAttribute('src'));
 </script>
